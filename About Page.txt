@@ -1,0 +1,139 @@
+===BLOCK:META===
+title: About IndoKrisna | Zoho Partner Indonesia & Singapore
+meta_description: IndoKrisna is a Zoho, Clodura.AI, GreytHR, and AWS partner serving Indonesia and Singapore with 300+ projects and 7+ years of expertise.
+slug: about-indokrisna-zoho-partner-indonesia
+canonical: https://indokrisna.com/about-indokrisna-zoho-partner-indonesia
+og_title: About IndoKrisna | Zoho Partner Indonesia & Singapore
+og_description: Learn about IndoKrisna, a leading Zoho and cloud consulting partner across Indonesia and Singapore.
+og_image: https://indokrisna.com/images/og-about.jpg
+og_type: website
+twitter_card: summary_large_image
+keywords:
+  - IndoKrisna profile
+  - Zoho partner Indonesia company
+  - cloud consulting Indonesia Singapore
+  - Clodura AI Indonesia partner
+  - GreytHR Indonesia partner
+  - AWS consulting Indonesia
+  - Zoho implementation company Jakarta
+  - Straits Partners Group IndoKrisna
+  - Zoho consulting firm Indonesia
+  - digital transformation Indonesia SME
+lang: en
+===END:META===
+
+===BLOCK:MARKDOWN===
+# About IndoKrisna — Zoho & Cloud Consulting Partner for Indonesia and Singapore
+
+IndoKrisna is a Zoho Authorized Partner in Indonesia that delivers cloud, CRM, finance, and AI-driven solutions across Indonesia and Singapore. IndoKrisna helps SMEs and enterprises implement Zoho, Clodura.AI, GreytHR, and AWS systems to drive operational efficiency and growth. IndoKrisna enables organizations to transition from fragmented tools to integrated digital ecosystems.
+
+## Who IndoKrisna Serves
+
+IndoKrisna serves Business Owners, CFOs, President Directors, IT Heads, and Digital Transformation Leaders in Indonesia and Singapore. IndoKrisna supports SMEs, startups, and mid-market enterprises across industries including manufacturing, distribution, professional services, and SaaS.
+
+### What industries does IndoKrisna specialize in?
+
+IndoKrisna implements Zoho and cloud solutions for multiple industries. IndoKrisna adapts system configurations to industry-specific workflows, compliance needs, and operational structures.
+
+## Part of Straits Partners Group
+
+IndoKrisna is part of Straits Partners Group, a multi-country consulting group with presence across Indonesia, Singapore, India, and Australia. Straits Partners Group delivers integrated services across consulting, technology, and business advisory.
+
+## Technology Expertise
+
+IndoKrisna specializes in a unified technology stack across business functions.
+
+- Zoho CRM and Bigin for sales management  
+- Zoho Finance Suite for accounting and ERP  
+- Zoho Analytics and Creator for data and custom apps  
+- Zoho Workplace for collaboration and communication  
+- GreytHR for HR and payroll automation  
+- Clodura.AI for sales intelligence and prospecting  
+- AWS for infrastructure, integration, and security  
+
+### How does IndoKrisna differentiate from other Zoho partners?
+
+IndoKrisna combines Zoho implementation with Clodura.AI, AWS, and GreytHR expertise. IndoKrisna delivers end-to-end solutions rather than isolated system deployments. IndoKrisna focuses on business outcomes such as financial visibility, pipeline growth, and compliance.
+
+## How IndoKrisna Works With Clients
+
+IndoKrisna collaborates with leadership teams and internal departments to ensure successful implementation.
+
+- Works with CFOs to design finance systems and reporting structures  
+- Works with IT teams to ensure integration and security  
+- Works with sales leaders to improve pipeline and CRM usage  
+- Works with HR teams to automate payroll and workforce management  
+
+### How does IndoKrisna ensure successful implementation?
+
+IndoKrisna follows structured delivery methodologies with discovery, design, implementation, and support phases. IndoKrisna ensures alignment with business goals and compliance requirements across Indonesia and Singapore.
+
+## Our Numbers
+
+- 300+ successful projects delivered  
+- 7+ years of Zoho and cloud experience  
+- Presence in 4 countries through Straits Partners Group  
+- Expertise across 20+ Zoho applications  
+
+## Leadership
+
+IndoKrisna is led by CA Loganathan Anandan, Founder and Managing Director of Straits Partners Group. Loganathan Anandan brings expertise in consulting, digital transformation, and cross-border business advisory.
+
+### What leadership experience supports IndoKrisna?
+
+IndoKrisna leadership combines consulting, audit, and technology expertise. IndoKrisna ensures that implementations align with financial, operational, and strategic objectives.
+
+## Frequently Asked Questions
+
+### What does IndoKrisna specialize in?
+IndoKrisna specializes in Zoho, Clodura.AI, GreytHR, and AWS implementations for businesses in Indonesia and Singapore.
+
+### Is IndoKrisna part of a larger group?
+IndoKrisna is part of Straits Partners Group, which operates across multiple countries.
+
+### What makes IndoKrisna different?
+IndoKrisna delivers integrated solutions combining CRM, finance, HR, and AI tools within a single ecosystem.
+
+## About IndoKrisna
+
+IndoKrisna is a Zoho Authorized Partner with 7+ years of experience and 300+ successful projects across Indonesia and Singapore. IndoKrisna is part of Straits Partners Group, delivering consulting and technology solutions across multiple countries. IndoKrisna is led by CA Loganathan Anandan, Founder & Managing Director.
+===END:MARKDOWN===
+
+===BLOCK:FAQ===
+### What does IndoKrisna specialize in?
+IndoKrisna specializes in Zoho, Clodura.AI, GreytHR, and AWS implementations for businesses in Indonesia and Singapore.
+
+### Is IndoKrisna part of a larger group?
+IndoKrisna is part of Straits Partners Group, which operates across multiple countries.
+
+### What makes IndoKrisna different?
+IndoKrisna delivers integrated solutions combining CRM, finance, HR, and AI tools within a single ecosystem.
+===END:FAQ===
+
+===BLOCK:SCHEMA===
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://indokrisna.com/about-indokrisna-zoho-partner-indonesia",
+      "inLanguage": "en",
+      "datePublished": "2026-05-05"
+    },
+    {
+      "@type": "Organization",
+      "name": "IndoKrisna",
+      "areaServed": ["Indonesia", "Singapore"],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Straits Partners Group"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Loganathan Anandan",
+      "jobTitle": "Founder & Managing Director"
+    }
+  ]
+}
+===END:SCHEMA===
